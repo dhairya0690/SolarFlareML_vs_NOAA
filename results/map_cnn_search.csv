@@ -1,0 +1,13 @@
+config,seed,val_brier,best_epoch,epochs_run
+"width=8 dropout=0.1 (19,321 weights)",0,0.057213317542093474,11,37
+"width=8 dropout=0.1 (19,321 weights)",1,0.05692176763067554,18,44
+"width=8 dropout=0.1 (19,321 weights)",2,0.05699636471497009,21,47
+"width=8 dropout=0.3 (19,321 weights)",0,0.05773651294336542,17,43
+"width=8 dropout=0.3 (19,321 weights)",1,0.0573510493960033,12,38
+"width=8 dropout=0.3 (19,321 weights)",2,0.05733972460121615,12,38
+"width=16 dropout=0.1 (39,761 weights)",0,0.05737727592952963,13,39
+"width=16 dropout=0.1 (39,761 weights)",1,0.057743619680896065,10,36
+"width=16 dropout=0.1 (39,761 weights)",2,0.05751952175073307,21,47
+"width=16 dropout=0.3 (39,761 weights)",0,0.05753593499339532,22,48
+"width=16 dropout=0.3 (39,761 weights)",1,0.05780041868360475,20,46
+"width=16 dropout=0.3 (39,761 weights)",2,0.05781102965719982,7,33

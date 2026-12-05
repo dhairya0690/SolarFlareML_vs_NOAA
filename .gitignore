@@ -1,0 +1,26 @@
+# Python environment (rebuild with: pip install -r requirements.txt)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data: downloaded/rebuilt by scripts, not stored in Git
+data/raw/
+# processed: keep only the small finished tables (so the Dell can train without downloading)
+data/processed/*
+!data/processed/*.parquet
+!data/processed/build_report.txt
+
+# Large or generated outputs
+results/models/
+*.pt
+*.keras
+*.h5
+
+# Notebooks / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+
+# Local slide build script (not shared)
+presentation/build_deck.py

@@ -1,0 +1,33 @@
+{
+  "persistence": {
+    "p_if_M_today": 0.5950570342205324,
+    "p_if_quiet": 0.1259779338014042
+  },
+  "mcintosh": {
+    "global_rate": 0.07489671128739052,
+    "unassigned_rate": 0.0926405607191833,
+    "n_classes": 63,
+    "top_classes": {
+      "FKC": 1.113,
+      "FHC": 0.698,
+      "EKC": 0.548,
+      "DKC": 0.547,
+      "FKI": 0.526,
+      "FSC": 0.517,
+      "FAC": 0.411,
+      "EHC": 0.348
+    }
+  },
+  "logistic": {
+    "top_coefs": {
+      "area_max": 0.777,
+      "logmax_1d": 0.581,
+      "n_regions": -0.566,
+      "logmax_3d": 0.554,
+      "f107_obs": 0.523,
+      "nC_1d": 0.488,
+      "nC_7d": -0.412,
+      "n_beta": 0.34
+    }
+  }
+}

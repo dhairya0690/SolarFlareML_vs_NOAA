@@ -1,0 +1,19 @@
+:Product: 19990615events.txt
+:Created: 1999 Jun 18 0302 UT
+:Date: 1999 06 15
+# Prepared by the U.S. Dept. of Commerce, NOAA, Space Environment Center.
+#
+# Missing data: ////
+#                            Edited Events for 1999 Jun 15
+#
+#Event    Begin    Max       End  Obs  Q  Type  Loc/Frq   Particulars       Reg#
+#-------------------------------------------------------------------------------
+
+400  +     0028   0031      0035  GO8  5   XRA  1-8A      C1.0    3.7E-04   8583
+400  +     0030   0031      0036  HOL  3   FLA  S11E30    SF                8583
+
+410        0034   0037      0041  HOL  3   FLA  N26W10    SF                8582
+
+510        1103   1114      1150  GO8  5   XRA  1-8A      C1.2                  
+
+470       B1300   ////      1435  RAM  3   DSF  S23W44    08      B.7A          

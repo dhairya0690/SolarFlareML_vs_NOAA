@@ -1,0 +1,148 @@
+where,forecast,days,missing
+day1,y,1456,0
+day1,Climatology,1456,0
+day1,Persistence,1456,0
+day1,NOAA,1456,0
+day1,McIntosh-Poisson,1456,1
+day1,Logistic,1456,0
+day1,MLP,1456,0
+day1,MLP+NOAA,1456,0
+day1,1D CNN (W=27),1456,0
+day1,LSTM (W=27),1456,0
+day1,LSTM (W=27) [cpu],1456,0
+day1,LSTM (W=7),1456,0
+day1,LSTM (W=27) +NOAA,1456,0
+day1,2D map CNN,1456,0
+day1,TF LSTM (W=27),1456,0
+C_d1,y,1456,0
+C_d1,Climatology,1456,0
+C_d1,Persistence,1456,0
+C_d1,Logistic,1456,0
+C_d1,MLP,1456,0
+C_d1,1D CNN,1456,0
+C_d1,LSTM,1456,0
+C_d1,2D map CNN,1456,0
+C_d1,TF LSTM,1456,0
+C_d2,y,1455,0
+C_d2,Climatology,1455,0
+C_d2,Persistence,1455,0
+C_d2,Logistic,1455,0
+C_d2,MLP,1455,0
+C_d2,1D CNN,1455,0
+C_d2,LSTM,1455,0
+C_d2,2D map CNN,1455,0
+C_d2,TF LSTM,1455,0
+C_d3,y,1455,0
+C_d3,Climatology,1455,0
+C_d3,Persistence,1455,0
+C_d3,Logistic,1455,0
+C_d3,MLP,1455,0
+C_d3,1D CNN,1455,0
+C_d3,LSTM,1455,0
+C_d3,2D map CNN,1455,0
+C_d3,TF LSTM,1455,0
+M_d1,y,1456,0
+M_d1,Climatology,1456,0
+M_d1,Persistence,1456,0
+M_d1,NOAA,1456,0
+M_d1,Logistic,1456,0
+M_d1,MLP,1456,0
+M_d1,MLP+NOAA,1456,0
+M_d1,1D CNN,1456,0
+M_d1,LSTM,1456,0
+M_d1,2D map CNN,1456,0
+M_d1,TF LSTM,1456,0
+M_d2,y,1455,0
+M_d2,Climatology,1455,0
+M_d2,Persistence,1455,0
+M_d2,NOAA,1455,0
+M_d2,Logistic,1455,0
+M_d2,MLP,1455,0
+M_d2,MLP+NOAA,1455,0
+M_d2,1D CNN,1455,0
+M_d2,LSTM,1455,0
+M_d2,2D map CNN,1455,0
+M_d2,TF LSTM,1455,0
+M_d3,y,1455,0
+M_d3,Climatology,1455,0
+M_d3,Persistence,1455,0
+M_d3,NOAA,1455,0
+M_d3,Logistic,1455,0
+M_d3,MLP,1455,0
+M_d3,MLP+NOAA,1455,0
+M_d3,1D CNN,1455,0
+M_d3,LSTM,1455,0
+M_d3,2D map CNN,1455,0
+M_d3,TF LSTM,1455,0
+X_d1,y,1456,0
+X_d1,Climatology,1456,0
+X_d1,Persistence,1456,0
+X_d1,NOAA,1456,0
+X_d1,Logistic,1456,0
+X_d1,MLP,1456,0
+X_d1,MLP+NOAA,1456,0
+X_d1,1D CNN,1456,0
+X_d1,LSTM,1456,0
+X_d1,2D map CNN,1456,0
+X_d1,TF LSTM,1456,0
+X_d2,y,1455,0
+X_d2,Climatology,1455,0
+X_d2,Persistence,1455,0
+X_d2,NOAA,1455,0
+X_d2,Logistic,1455,0
+X_d2,MLP,1455,0
+X_d2,MLP+NOAA,1455,0
+X_d2,1D CNN,1455,0
+X_d2,LSTM,1455,0
+X_d2,2D map CNN,1455,0
+X_d2,TF LSTM,1455,0
+X_d3,y,1455,0
+X_d3,Climatology,1455,0
+X_d3,Persistence,1455,0
+X_d3,NOAA,1455,0
+X_d3,Logistic,1455,0
+X_d3,MLP,1455,0
+X_d3,MLP+NOAA,1455,0
+X_d3,1D CNN,1455,0
+X_d3,LSTM,1455,0
+X_d3,2D map CNN,1455,0
+X_d3,TF LSTM,1455,0
+G_d1,y,1440,0
+G_d1,Climatology,1440,0
+G_d1,Persistence,1440,0
+G_d1,NOAA,1440,0
+G_d1,Recurrence (27 d),1440,18
+G_d1,NOAA Ap (calibrated),1440,1
+G_d1,Logistic,1440,0
+G_d1,MLP,1440,0
+G_d1,MLP+NOAA,1440,0
+G_d1,1D CNN,1440,0
+G_d1,LSTM,1440,0
+G_d1,2D map CNN,1440,0
+G_d1,TF LSTM,1440,0
+G_d2,y,1440,0
+G_d2,Climatology,1440,0
+G_d2,Persistence,1440,0
+G_d2,NOAA,1440,0
+G_d2,Recurrence (27 d),1440,18
+G_d2,NOAA Ap (calibrated),1440,1
+G_d2,Logistic,1440,0
+G_d2,MLP,1440,0
+G_d2,MLP+NOAA,1440,0
+G_d2,1D CNN,1440,0
+G_d2,LSTM,1440,0
+G_d2,2D map CNN,1440,0
+G_d2,TF LSTM,1440,0
+G_d3,y,1440,0
+G_d3,Climatology,1440,0
+G_d3,Persistence,1440,0
+G_d3,NOAA,1440,0
+G_d3,Recurrence (27 d),1440,18
+G_d3,NOAA Ap (calibrated),1440,1
+G_d3,Logistic,1440,0
+G_d3,MLP,1440,0
+G_d3,MLP+NOAA,1440,0
+G_d3,1D CNN,1440,0
+G_d3,LSTM,1440,0
+G_d3,2D map CNN,1440,0
+G_d3,TF LSTM,1440,0

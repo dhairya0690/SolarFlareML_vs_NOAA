@@ -1,0 +1,256 @@
+PyTorch 2.15.0 | TUNED | device mps | tasks C_d1 C_d2 C_d3 M_d1 M_d2 M_d3 X_d1 X_d2 X_d3 G_d1 G_d2 G_d3 | models mlp cnn lstm map logistic
+maps built in 0 s
+
+=== C_d1 | train 6563 days (63.2% event) | val 1456 days (39.4%, 574 events)
+  MLP          best epochs [4, 3, 3, 5, 3] chose {'hidden': (128, 64), 'dropout': 0.1}   [0.2 min]
+  1D CNN       best epochs [19, 20, 21, 17, 11] chose {'channels': 16, 'dropout': 0.1}   [1.2 min]
+  LSTM         best epochs [20, 19, 17, 20, 18] chose {'hidden': 32, 'dropout': 0.3}   [3.3 min]
+  2D map CNN   best epochs [12, 12, 12, 10, 9] chose {'width': 8, 'dropout': 0.1}   [9.2 min]
+  done in 9.2 min, val days scored: 1456
+
+=== C_d2 | train 6563 days (63.2% event) | val 1455 days (39.2%, 571 events)
+  MLP          best epochs [129, 119, 173, 111, 168] chose {'hidden': (32,), 'dropout': 0.3}   [0.4 min]
+  1D CNN       best epochs [32, 16, 21, 17, 22] chose {'channels': 16, 'dropout': 0.1}   [1.5 min]
+  LSTM         best epochs [15, 15, 14, 13, 14] chose {'hidden': 32, 'dropout': 0.1}   [3.3 min]
+  2D map CNN   best epochs [12, 12, 10, 13, 18] chose {'width': 8, 'dropout': 0.1}   [9.1 min]
+  done in 9.1 min, val days scored: 1455
+
+=== C_d3 | train 6563 days (63.2% event) | val 1455 days (39.2%, 570 events)
+  MLP          best epochs [192, 146, 153, 158, 126] chose {'hidden': (32,), 'dropout': 0.3}   [0.4 min]
+  1D CNN       best epochs [28, 40, 21, 19, 15] chose {'channels': 16, 'dropout': 0.3}   [1.5 min]
+  LSTM         best epochs [12, 11, 9, 8, 10] chose {'hidden': 64, 'dropout': 0.1}   [3.1 min]
+  2D map CNN   best epochs [15, 7, 10, 15, 9] chose {'width': 8, 'dropout': 0.1}   [8.7 min]
+  done in 8.8 min, val days scored: 1455
+
+=== M_d1 | train 6563 days (23.9% event) | val 1456 days (9.1%, 133 events)
+  MLP          best epochs [7, 10, 21, 7, 8] chose {'hidden': (64, 32), 'dropout': 0.1}   [0.2 min]
+  1D CNN       best epochs [7, 5, 7, 5, 8] chose {'channels': 32, 'dropout': 0.1}   [1.1 min]
+  LSTM         best epochs [19, 11, 17, 11, 30] chose {'hidden': 64, 'dropout': 0.3}   [2.9 min]
+  2D map CNN   best epochs [11, 18, 21, 21, 13] chose {'width': 8, 'dropout': 0.1}   [9.3 min]
+  done in 9.3 min, val days scored: 1456
+
+=== M_d2 | train 6563 days (23.9% event) | val 1455 days (9.1%, 132 events)
+  MLP          best epochs [58, 81, 46, 113, 86] chose {'hidden': (32,), 'dropout': 0.3}   [0.3 min]
+  1D CNN       best epochs [17, 25, 14, 23, 15] chose {'channels': 16, 'dropout': 0.1}   [1.3 min]
+  LSTM         best epochs [13, 10, 14, 8, 11] chose {'hidden': 64, 'dropout': 0.3}   [3.0 min]
+  2D map CNN   best epochs [13, 30, 11, 19, 25] chose {'width': 8, 'dropout': 0.1}   [10.4 min]
+  done in 10.4 min, val days scored: 1455
+
+=== M_d3 | train 6563 days (23.9% event) | val 1455 days (9.1%, 133 events)
+  MLP          best epochs [44, 56, 70, 49, 84] chose {'hidden': (32,), 'dropout': 0.1}   [0.2 min]
+  1D CNN       best epochs [17, 21, 21, 17, 11] chose {'channels': 16, 'dropout': 0.1}   [1.2 min]
+  LSTM         best epochs [8, 9, 11, 10, 10] chose {'hidden': 64, 'dropout': 0.1}   [2.8 min]
+  2D map CNN   best epochs [32, 54, 37, 49, 51] chose {'width': 8, 'dropout': 0.3}   [11.9 min]
+  done in 11.9 min, val days scored: 1455
+
+=== X_d1 | train 6563 days (3.2% event) | val 1456 days (0.7%, 10 events)
+  MLP          best epochs [112, 70, 104, 66, 83] chose {'hidden': (64, 32), 'dropout': 0.3}   [0.5 min]
+  1D CNN       best epochs [45, 30, 38, 39, 28] chose {'channels': 16, 'dropout': 0.3}   [1.7 min]
+  LSTM         best epochs [34, 15, 32, 47, 58] chose {'hidden': 64, 'dropout': 0.1}   [4.4 min]
+  2D map CNN   best epochs [5, 4, 8, 3, 5] chose {'width': 16, 'dropout': 0.1}   [9.5 min]
+  done in 9.5 min, val days scored: 1456
+
+=== X_d2 | train 6563 days (3.2% event) | val 1455 days (0.8%, 11 events)
+  MLP          best epochs [80, 98, 88, 50, 90] chose {'hidden': (64, 32), 'dropout': 0.1}   [0.5 min]
+  1D CNN       best epochs [11, 11, 26, 24, 15] chose {'channels': 16, 'dropout': 0.1}   [1.4 min]
+  LSTM         best epochs [34, 20, 34, 34, 33] chose {'hidden': 64, 'dropout': 0.3}   [4.0 min]
+  2D map CNN   best epochs [33, 33, 57, 40, 36] chose {'width': 8, 'dropout': 0.1}   [13.5 min]
+  done in 13.5 min, val days scored: 1455
+
+=== X_d3 | train 6563 days (3.2% event) | val 1455 days (0.8%, 11 events)
+  MLP          best epochs [50, 67, 71, 51, 12] chose {'hidden': (128, 64), 'dropout': 0.1}   [0.4 min]
+  1D CNN       best epochs [17, 23, 21, 28, 29] chose {'channels': 16, 'dropout': 0.1}   [1.4 min]
+  LSTM         best epochs [15, 9, 21, 19, 22] chose {'hidden': 64, 'dropout': 0.1}   [3.5 min]
+  2D map CNN   best epochs [13, 9, 21, 21, 12] chose {'width': 8, 'dropout': 0.1}   [9.7 min]
+  done in 9.7 min, val days scored: 1455
+
+=== G_d1 | train 6541 days (4.6% event) | val 1440 days (4.5%, 65 events)
+  MLP          best epochs [24, 22, 17, 14, 18] chose {'hidden': (128, 64), 'dropout': 0.1}   [0.3 min]
+  1D CNN       best epochs [22, 30, 30, 27, 26] chose {'channels': 16, 'dropout': 0.1}   [1.5 min]
+  LSTM         best epochs [22, 22, 19, 28, 25] chose {'hidden': 64, 'dropout': 0.1}   [3.9 min]
+  2D map CNN   best epochs [43, 33, 21, 24, 42] chose {'width': 16, 'dropout': 0.1}   [14.4 min]
+  done in 14.4 min, val days scored: 1421
+
+=== G_d2 | train 6541 days (4.6% event) | val 1440 days (4.5%, 65 events)
+  MLP          best epochs [14, 5, 9, 12, 8] chose {'hidden': (128, 64), 'dropout': 0.1}   [0.2 min]
+  1D CNN       best epochs [10, 19, 18, 20, 18] chose {'channels': 32, 'dropout': 0.3}   [1.4 min]
+  LSTM         best epochs [21, 32, 18, 15, 19] chose {'hidden': 32, 'dropout': 0.3}   [3.4 min]
+  2D map CNN   best epochs [61, 46, 57, 68, 62] chose {'width': 8, 'dropout': 0.3}   [13.7 min]
+  done in 13.7 min, val days scored: 1421
+
+=== G_d3 | train 6541 days (4.6% event) | val 1440 days (4.4%, 64 events)
+  MLP          best epochs [6, 4, 5, 3, 3] chose {'hidden': (128, 64), 'dropout': 0.1}   [0.2 min]
+  1D CNN       best epochs [17, 19, 16, 22, 20] chose {'channels': 32, 'dropout': 0.3}   [1.4 min]
+  LSTM         best epochs [11, 41, 3, 3, 10] chose {'hidden': 32, 'dropout': 0.1}   [3.2 min]
+  2D map CNN   best epochs [41, 41, 37, 34, 45] chose {'width': 16, 'dropout': 0.1}   [14.0 min]
+  done in 14.0 min, val days scored: 1421
+
+=== validation 2015-2018 | total 133.5 min ===
+
+Brier skill score (higher = better; NaN = not available for that task):
+task                   C_d1   C_d2   C_d3   M_d1   M_d2   M_d3   X_d1   X_d2   X_d3   G_d1   G_d2   G_d3
+forecast                                                                                                
+Climatology           0.357  0.343  0.337  0.108  0.098  0.090 -0.022 -0.026 -0.028 -0.025 -0.031 -0.035
+Persistence           0.395  0.300  0.238  0.092  0.019 -0.038 -0.027 -0.025 -0.027  0.073 -0.014 -0.018
+Logistic              0.556  0.497  0.466  0.318  0.243  0.190  0.115  0.113  0.077  0.115  0.023  0.015
+MLP                   0.557  0.495  0.464  0.317  0.259  0.205  0.195  0.170  0.071  0.105  0.030  0.022
+1D CNN                0.551  0.480  0.445  0.315  0.234  0.184  0.196  0.061  0.029  0.091  0.051  0.045
+LSTM                  0.555  0.483  0.449  0.331  0.248  0.199  0.188  0.103  0.042  0.085  0.027  0.032
+2D map CNN            0.553  0.483  0.460  0.315  0.251  0.235  0.139  0.109  0.047  0.116  0.058  0.038
+MLP [main]            0.556  0.492  0.456  0.317  0.252  0.199  0.168  0.170  0.044  0.106  0.030  0.020
+1D CNN [main]         0.546  0.476  0.441  0.315  0.238  0.187  0.151  0.046  0.020  0.097  0.046  0.045
+LSTM [main]           0.553  0.483  0.448  0.331  0.248  0.198  0.154  0.103  0.038  0.085  0.026  0.020
+2D map CNN [main]     0.553  0.483  0.460  0.315  0.251  0.233  0.133  0.109  0.047  0.116  0.054  0.030
+NOAA                    NaN    NaN    NaN  0.279  0.225  0.176  0.031  0.085  0.026 -0.058 -0.102 -0.101
+Recurrence (27 d)       NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.014  0.013  0.014
+NOAA Ap (calibrated)    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.101  0.066  0.043
+
+AUC:
+task                   C_d1   C_d2   C_d3   M_d1   M_d2   M_d3   X_d1   X_d2   X_d3   G_d1   G_d2   G_d3
+forecast                                                                                                
+Climatology           0.847  0.841  0.839  0.806  0.798  0.793  0.740  0.656  0.619  0.600  0.582  0.583
+Persistence           0.823  0.789  0.765  0.703  0.671  0.637  0.597  0.588  0.588  0.656  0.518  0.492
+Logistic              0.923  0.900  0.889  0.916  0.885  0.859  0.971  0.935  0.900  0.795  0.735  0.700
+MLP                   0.923  0.900  0.888  0.914  0.886  0.861  0.967  0.946  0.876  0.795  0.740  0.696
+1D CNN                0.921  0.895  0.883  0.911  0.878  0.852  0.977  0.929  0.861  0.788  0.741  0.723
+LSTM                  0.922  0.896  0.885  0.915  0.884  0.858  0.982  0.946  0.910  0.800  0.735  0.668
+2D map CNN            0.921  0.896  0.887  0.913  0.885  0.875  0.966  0.932  0.906  0.798  0.763  0.697
+MLP [main]            0.923  0.899  0.886  0.914  0.884  0.860  0.966  0.946  0.883  0.798  0.748  0.697
+1D CNN [main]         0.920  0.894  0.881  0.911  0.878  0.853  0.973  0.921  0.854  0.789  0.740  0.721
+LSTM [main]           0.921  0.896  0.884  0.915  0.884  0.859  0.981  0.946  0.907  0.805  0.725  0.690
+2D map CNN [main]     0.921  0.896  0.887  0.913  0.885  0.873  0.967  0.932  0.906  0.802  0.764  0.698
+NOAA                    NaN    NaN    NaN  0.896  0.870  0.833  0.860  0.827  0.693  0.839  0.779  0.760
+Recurrence (27 d)       NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.559  0.558  0.559
+NOAA Ap (calibrated)    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN    NaN  0.860  0.827  0.790
+
+All-clear fraction at 5% miss:
+task                  C_d1  C_d2  C_d3  M_d1  M_d2  M_d3  X_d1  X_d2  X_d3  G_d1  G_d2  G_d3
+forecast                                                                                    
+Climatology           0.24  0.24  0.24  0.21  0.21  0.21  0.00  0.00  0.00  0.00  0.00  0.00
+Persistence           0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+Logistic              0.40  0.33  0.34  0.62  0.48  0.42  0.91  0.77  0.62  0.23  0.18  0.27
+MLP                   0.40  0.33  0.32  0.58  0.51  0.39  0.85  0.81  0.72  0.23  0.23  0.26
+1D CNN                0.39  0.33  0.33  0.57  0.49  0.45  0.90  0.75  0.61  0.27  0.29  0.25
+LSTM                  0.38  0.33  0.33  0.59  0.54  0.48  0.94  0.81  0.70  0.37  0.19  0.05
+2D map CNN            0.40  0.33  0.31  0.58  0.52  0.43  0.88  0.79  0.70  0.21  0.27  0.13
+MLP [main]            0.40  0.34  0.32  0.58  0.53  0.44  0.82  0.81  0.78  0.22  0.27  0.28
+1D CNN [main]         0.40  0.33  0.33  0.57  0.46  0.45  0.89  0.73  0.51  0.34  0.30  0.22
+LSTM [main]           0.38  0.33  0.33  0.59  0.54  0.48  0.94  0.81  0.71  0.37  0.31  0.25
+2D map CNN [main]     0.40  0.33  0.31  0.58  0.52  0.43  0.88  0.79  0.70  0.24  0.23  0.25
+NOAA                   NaN   NaN   NaN  0.00  0.00  0.00  0.00  0.00  0.00  0.24  0.00  0.00
+Recurrence (27 d)      NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  0.00  0.00  0.00
+NOAA Ap (calibrated)   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  0.47  0.26  0.29
+
+Event days in val: {'C_d1': 574, 'C_d2': 571, 'C_d3': 570, 'M_d1': 133, 'M_d2': 132, 'M_d3': 133, 'X_d1': 10, 'X_d2': 11, 'X_d3': 11, 'G_d1': 64, 'G_d2': 64, 'G_d3': 63}
+
+Brier difference (model minus reference; negative = model better):
+task      model                   vs  brier_diff  ci_low  ci_high verdict
+C_d1        MLP           MLP [main]     -0.0002 -0.0008   0.0004    n.s.
+C_d1     1D CNN        1D CNN [main]     -0.0011 -0.0023  -0.0002  better
+C_d1       LSTM          LSTM [main]     -0.0005 -0.0012   0.0003    n.s.
+C_d1 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+C_d2        MLP           MLP [main]     -0.0007 -0.0025   0.0008    n.s.
+C_d2     1D CNN        1D CNN [main]     -0.0009 -0.0025   0.0006    n.s.
+C_d2       LSTM          LSTM [main]     -0.0000 -0.0013   0.0013    n.s.
+C_d2 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+C_d3        MLP           MLP [main]     -0.0020 -0.0041  -0.0002  better
+C_d3     1D CNN        1D CNN [main]     -0.0010 -0.0034   0.0011    n.s.
+C_d3       LSTM          LSTM [main]     -0.0002 -0.0011   0.0007    n.s.
+C_d3 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+M_d1   Logistic                 NOAA     -0.0033 -0.0068  -0.0006  better
+M_d1        MLP                 NOAA     -0.0031 -0.0074   0.0000    n.s.
+M_d1        MLP           MLP [main]      0.0000  0.0000   0.0000    n.s.
+M_d1     1D CNN                 NOAA     -0.0030 -0.0065  -0.0001  better
+M_d1     1D CNN        1D CNN [main]      0.0000  0.0000   0.0000    n.s.
+M_d1       LSTM                 NOAA     -0.0043 -0.0089  -0.0006  better
+M_d1       LSTM          LSTM [main]      0.0000  0.0000   0.0000    n.s.
+M_d1 2D map CNN                 NOAA     -0.0030 -0.0062  -0.0002  better
+M_d1 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+M_d2   Logistic                 NOAA     -0.0015 -0.0043   0.0008    n.s.
+M_d2        MLP                 NOAA     -0.0027 -0.0063   0.0004    n.s.
+M_d2        MLP           MLP [main]     -0.0006 -0.0012  -0.0000  better
+M_d2     1D CNN                 NOAA     -0.0007 -0.0041   0.0025    n.s.
+M_d2     1D CNN        1D CNN [main]      0.0003 -0.0001   0.0008    n.s.
+M_d2       LSTM                 NOAA     -0.0019 -0.0052   0.0013    n.s.
+M_d2       LSTM          LSTM [main]      0.0000  0.0000   0.0000    n.s.
+M_d2 2D map CNN                 NOAA     -0.0021 -0.0053   0.0005    n.s.
+M_d2 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+M_d3   Logistic                 NOAA     -0.0012 -0.0048   0.0021    n.s.
+M_d3        MLP                 NOAA     -0.0024 -0.0067   0.0012    n.s.
+M_d3        MLP           MLP [main]     -0.0005 -0.0014   0.0004    n.s.
+M_d3     1D CNN                 NOAA     -0.0006 -0.0047   0.0035    n.s.
+M_d3     1D CNN        1D CNN [main]      0.0003 -0.0004   0.0010    n.s.
+M_d3       LSTM                 NOAA     -0.0019 -0.0062   0.0020    n.s.
+M_d3       LSTM          LSTM [main]     -0.0000 -0.0004   0.0003    n.s.
+M_d3 2D map CNN                 NOAA     -0.0049 -0.0092  -0.0013  better
+M_d3 2D map CNN    2D map CNN [main]     -0.0001 -0.0010   0.0008    n.s.
+X_d1   Logistic                 NOAA     -0.0006 -0.0012   0.0000    n.s.
+X_d1        MLP                 NOAA     -0.0011 -0.0019  -0.0006  better
+X_d1        MLP           MLP [main]     -0.0002 -0.0007   0.0002    n.s.
+X_d1     1D CNN                 NOAA     -0.0011 -0.0025  -0.0003  better
+X_d1     1D CNN        1D CNN [main]     -0.0003 -0.0010   0.0001    n.s.
+X_d1       LSTM                 NOAA     -0.0011 -0.0019  -0.0004  better
+X_d1       LSTM          LSTM [main]     -0.0002 -0.0005  -0.0000  better
+X_d1 2D map CNN                 NOAA     -0.0007 -0.0015   0.0000    n.s.
+X_d1 2D map CNN    2D map CNN [main]     -0.0000 -0.0002   0.0001    n.s.
+X_d2   Logistic                 NOAA     -0.0002 -0.0008   0.0003    n.s.
+X_d2        MLP                 NOAA     -0.0006 -0.0011  -0.0003  better
+X_d2        MLP           MLP [main]      0.0000  0.0000   0.0000    n.s.
+X_d2     1D CNN                 NOAA      0.0002 -0.0011   0.0022    n.s.
+X_d2     1D CNN        1D CNN [main]     -0.0001 -0.0004   0.0001    n.s.
+X_d2       LSTM                 NOAA     -0.0001 -0.0010   0.0010    n.s.
+X_d2       LSTM          LSTM [main]      0.0000  0.0000   0.0000    n.s.
+X_d2 2D map CNN                 NOAA     -0.0002 -0.0012   0.0013    n.s.
+X_d2 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+X_d3   Logistic                 NOAA     -0.0004 -0.0008  -0.0001  better
+X_d3        MLP                 NOAA     -0.0003 -0.0008   0.0002    n.s.
+X_d3        MLP           MLP [main]     -0.0002 -0.0007   0.0001    n.s.
+X_d3     1D CNN                 NOAA     -0.0000 -0.0010   0.0015    n.s.
+X_d3     1D CNN        1D CNN [main]     -0.0001 -0.0002   0.0000    n.s.
+X_d3       LSTM                 NOAA     -0.0001 -0.0009   0.0010    n.s.
+X_d3       LSTM          LSTM [main]     -0.0000 -0.0001   0.0000    n.s.
+X_d3 2D map CNN                 NOAA     -0.0002 -0.0009   0.0008    n.s.
+X_d3 2D map CNN    2D map CNN [main]      0.0000  0.0000   0.0000    n.s.
+G_d1   Logistic                 NOAA     -0.0075 -0.0122  -0.0027  better
+G_d1   Logistic NOAA Ap (calibrated)     -0.0006 -0.0048   0.0034    n.s.
+G_d1        MLP                 NOAA     -0.0070 -0.0113  -0.0024  better
+G_d1        MLP NOAA Ap (calibrated)     -0.0002 -0.0040   0.0035    n.s.
+G_d1        MLP           MLP [main]      0.0000 -0.0004   0.0005    n.s.
+G_d1     1D CNN                 NOAA     -0.0064 -0.0109  -0.0017  better
+G_d1     1D CNN NOAA Ap (calibrated)      0.0004 -0.0030   0.0037    n.s.
+G_d1     1D CNN        1D CNN [main]      0.0002 -0.0003   0.0008    n.s.
+G_d1       LSTM                 NOAA     -0.0062 -0.0110  -0.0010  better
+G_d1       LSTM NOAA Ap (calibrated)      0.0007 -0.0029   0.0044    n.s.
+G_d1       LSTM          LSTM [main]     -0.0000 -0.0003   0.0002    n.s.
+G_d1 2D map CNN                 NOAA     -0.0075 -0.0121  -0.0029  better
+G_d1 2D map CNN NOAA Ap (calibrated)     -0.0006 -0.0042   0.0030    n.s.
+G_d1 2D map CNN    2D map CNN [main]     -0.0000 -0.0004   0.0004    n.s.
+G_d2   Logistic                 NOAA     -0.0054 -0.0101  -0.0001  better
+G_d2   Logistic NOAA Ap (calibrated)      0.0019 -0.0016   0.0055    n.s.
+G_d2        MLP                 NOAA     -0.0057 -0.0106  -0.0002  better
+G_d2        MLP NOAA Ap (calibrated)      0.0016 -0.0018   0.0053    n.s.
+G_d2        MLP           MLP [main]      0.0000 -0.0003   0.0004    n.s.
+G_d2     1D CNN                 NOAA     -0.0066 -0.0113  -0.0009  better
+G_d2     1D CNN NOAA Ap (calibrated)      0.0006 -0.0029   0.0045    n.s.
+G_d2     1D CNN        1D CNN [main]     -0.0002 -0.0007   0.0001    n.s.
+G_d2       LSTM                 NOAA     -0.0056 -0.0108   0.0006    n.s.
+G_d2       LSTM NOAA Ap (calibrated)      0.0017 -0.0019   0.0061    n.s.
+G_d2       LSTM          LSTM [main]     -0.0001 -0.0005   0.0004    n.s.
+G_d2 2D map CNN                 NOAA     -0.0069 -0.0117  -0.0018  better
+G_d2 2D map CNN NOAA Ap (calibrated)      0.0003 -0.0031   0.0040    n.s.
+G_d2 2D map CNN    2D map CNN [main]     -0.0002 -0.0004   0.0000    n.s.
+G_d3   Logistic                 NOAA     -0.0049 -0.0088  -0.0005  better
+G_d3   Logistic NOAA Ap (calibrated)      0.0012 -0.0019   0.0042    n.s.
+G_d3        MLP                 NOAA     -0.0052 -0.0092  -0.0008  better
+G_d3        MLP NOAA Ap (calibrated)      0.0009 -0.0022   0.0041    n.s.
+G_d3        MLP           MLP [main]     -0.0001 -0.0004   0.0003    n.s.
+G_d3     1D CNN                 NOAA     -0.0062 -0.0101  -0.0019  better
+G_d3     1D CNN NOAA Ap (calibrated)     -0.0001 -0.0030   0.0029    n.s.
+G_d3     1D CNN        1D CNN [main]     -0.0000 -0.0002   0.0001    n.s.
+G_d3       LSTM                 NOAA     -0.0056 -0.0097  -0.0011  better
+G_d3       LSTM NOAA Ap (calibrated)      0.0005 -0.0025   0.0037    n.s.
+G_d3       LSTM          LSTM [main]     -0.0005 -0.0012   0.0001    n.s.
+G_d3 2D map CNN                 NOAA     -0.0059 -0.0098  -0.0017  better
+G_d3 2D map CNN NOAA Ap (calibrated)      0.0002 -0.0030   0.0036    n.s.
+G_d3 2D map CNN    2D map CNN [main]     -0.0003 -0.0014   0.0008    n.s.
+Saved: results/horizon_tuned_metrics.csv, results/horizon_tuned_pairs.csv, data/processed/horizon_tuned_*_preds.parquet

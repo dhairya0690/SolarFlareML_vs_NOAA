@@ -1,0 +1,45 @@
+=== 2026 HOLDOUT | commit e0f2c23 | 2026-11-24 19:05 | days with label: 318 (2026-01-01 to 2026-11-15) ===
+common days 318 | M-flare days 85 | base rate 0.267 | month-blocks 11
+
+##### PRIMARY (pre-declared): LSTM (1997-2025) vs NOAA, M-class day 1, Brier #####
+Brier LSTM 0.1692 | NOAA 0.1795
+difference -0.01031  95% CI [-0.01999, -0.00158]  -> better
+
+##### All forecasts (same days) #####
+            forecast   n  base_rate  brier     bss  bss_ci_low  bss_ci_high    auc    ece  allclear_1pct  allclear_5pct  allclear_10pct
+       LSTM (frozen) 318     0.2673 0.1679  0.1430      0.0387       0.2306 0.7456 0.0563         0.0472         0.1635          0.2862
+   MLP+NOAA (frozen) 318     0.2673 0.1680  0.1424      0.0345       0.2373 0.7463 0.0549         0.0440         0.1855          0.3239
+   Logistic (frozen) 318     0.2673 0.1680  0.1420      0.0299       0.2424 0.7368 0.0696         0.0157         0.1887          0.2893
+    LSTM (1997-2025) 318     0.2673 0.1692  0.1359      0.0241       0.2331 0.7443 0.0614         0.0314         0.2013          0.3145
+Logistic (1997-2025) 318     0.2673 0.1694  0.1353      0.0248       0.2309 0.7339 0.0845         0.0157         0.2201          0.2862
+MLP+NOAA (1997-2025) 318     0.2673 0.1694  0.1351      0.0223       0.2343 0.7390 0.0531         0.0409         0.2107          0.2862
+                NOAA 318     0.2673 0.1795  0.0833     -0.0433       0.1855 0.7013 0.0873         0.0283         0.0786          0.2233
+         Climatology 318     0.2673 0.2011 -0.0270     -0.0771      -0.0056 0.4916 0.0455         0.0031         0.0189          0.1415
+
+##### Paired Brier differences (negative = first forecast better) #####
+               model                vs  brier_diff   ci_low  ci_high verdict
+   Logistic (frozen)              NOAA    -0.01151 -0.01901 -0.00468  better
+       LSTM (frozen)              NOAA    -0.01169 -0.02161 -0.00359  better
+   MLP+NOAA (frozen)              NOAA    -0.01159 -0.01784 -0.00596  better
+    LSTM (1997-2025)              NOAA    -0.01031 -0.01999 -0.00158  better
+MLP+NOAA (1997-2025)              NOAA    -0.01014 -0.01686 -0.00317  better
+Logistic (1997-2025)              NOAA    -0.01018 -0.01820 -0.00337  better
+    LSTM (1997-2025)     LSTM (frozen)     0.00137 -0.00233  0.00480    n.s.
+MLP+NOAA (1997-2025) MLP+NOAA (frozen)     0.00144 -0.00173  0.00446    n.s.
+Logistic (1997-2025) Logistic (frozen)     0.00133 -0.00083  0.00354    n.s.
+
+##### By month #####
+  month  days  flare_days  brier NOAA  brier LSTM (1997-2025)  brier LSTM (frozen)  brier Logistic (1997-2025)
+2026-01    31           7      0.2202                  0.1791               0.1738                      0.1875
+2026-02    28          12      0.2055                  0.1950               0.1904                      0.1953
+2026-03    31           8      0.1977                  0.2150               0.2073                      0.2062
+2026-04    29           9      0.1657                  0.1504               0.1568                      0.1454
+2026-05    31           7      0.2072                  0.2002               0.1973                      0.2035
+2026-06    30           8      0.2187                  0.1907               0.1884                      0.1893
+2026-07    31          14      0.2135                  0.2146               0.2035                      0.2182
+2026-08    31           6      0.1131                  0.1023               0.1103                      0.1046
+2026-09    30           3      0.0859                  0.0727               0.0777                      0.0768
+2026-10    31           7      0.1698                  0.1697               0.1661                      0.1657
+2026-11    15           4      0.1753                  0.1720               0.1804                      0.1687
+
+Saved everything in results/holdout_2026/

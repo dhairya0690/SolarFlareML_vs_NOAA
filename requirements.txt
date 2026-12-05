@@ -1,0 +1,22 @@
+# ME 597 flare forecasting - Python 3.11 recommended
+#
+# Install:  pip install -r requirements.txt
+#
+# Dell with an NVIDIA GPU: install PyTorch FIRST with CUDA support, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# (check https://pytorch.org/get-started/locally/ for the current command),
+# then run the pip install line above.
+
+numpy
+pandas
+pyarrow
+requests
+tqdm
+scipy
+scikit-learn
+matplotlib
+torch
+tensorflow
+jupyter
+ipykernel
+pytest
